@@ -419,7 +419,7 @@ details[open] > summary .when-closed { display: none; }
 .tpost mjx-container[display="true"] { margin: 0 !important; padding: 0.1em 0; }
 
 figure.tfig { margin: 1.4em 0; text-align: center; }
-figure.tfig img { width: auto; max-width: 100%; }
+figure.tfig img { width: 560px; max-width: 100%; height: auto; }  /* all figs share one 6.5in canvas: one scale keeps labels near caption size */
 figure.tfig figcaption, figure.ttab figcaption { font-size: 14.5px; line-height: 1.45; color: var(--soft); text-align: left; margin-top: 0.5em; }
 figure.ttab { margin: 1.4em 0; }
 figure.ttab figcaption { margin: 0 0 0.5em; }
