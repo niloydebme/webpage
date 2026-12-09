@@ -479,3 +479,4 @@ ol.refs li { margin-bottom: 0.35em; }
   .tpost .eq { overflow-x: auto; overflow-y: hidden; padding: 0.5em 0; }
 }
 @media print { .bm-btn, .bm-panel { display: none !important; } }
+.tpost .tbl-wrap, .tpost .eq { position: relative; }  /* keep MathJax hidden copies inside scroll boxes */
