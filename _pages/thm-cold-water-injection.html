@@ -633,6 +633,25 @@ mathjax: lazy
 <li class="toc-ch"><a href="#references"><span class="tn"></span>References</a></li></ol></nav>
 <script>
 (function () {
+  var toc = document.querySelector('.ttoc');
+  if (toc) {
+    var chs = toc.querySelectorAll('.toc-ch');
+    chs.forEach(function (li) {
+      if (!li.querySelector('ol')) return;
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'toc-tg'; b.textContent = '▸'; b.setAttribute('aria-label', 'Show sections');
+      li.insertBefore(b, li.firstChild); li.classList.add('shut');
+      b.addEventListener('click', function () { li.classList.toggle('shut'); });
+    });
+    var all = document.createElement('button');
+    all.type = 'button'; all.className = 'toc-all'; all.textContent = 'Expand all';
+    toc.querySelector('h2').appendChild(all);
+    all.addEventListener('click', function () {
+      var open = all.textContent === 'Expand all';
+      chs.forEach(function (li) { if (li.querySelector('ol')) li.classList.toggle('shut', !open); });
+      all.textContent = open ? 'Collapse all' : 'Expand all';
+    });
+  }
   var btn = document.querySelector('.bm-btn'), panel = document.getElementById('bm-panel');
   function set(open) { panel.classList.toggle('open', open); btn.setAttribute('aria-expanded', open); }
   btn.addEventListener('click', function (e) { e.stopPropagation(); set(!panel.classList.contains('open')); });

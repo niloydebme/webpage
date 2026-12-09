@@ -480,3 +480,12 @@ ol.refs li { margin-bottom: 0.35em; }
 }
 @media print { .bm-btn, .bm-panel { display: none !important; } }
 .tpost .tbl-wrap, .tpost .eq { position: relative; }  /* keep MathJax hidden copies inside scroll boxes */
+
+/* Contents: single rule (chapter 1 rule closes it), foldable section lists */
+.ttoc { border-bottom: none; margin-bottom: 0; }
+.ttoc h2 { display: flex; justify-content: space-between; align-items: baseline; }
+.ttoc .toc-all { font-family: var(--sans); font-size: 13px; font-weight: 400; color: var(--link); background: none; border: 0; padding: 0; cursor: pointer; }
+.ttoc .toc-tg { font-size: 11px; width: 1.4em; margin-left: -1.4em; color: var(--grey); background: none; border: 0; padding: 0; cursor: pointer; transition: transform 0.15s; }
+.ttoc .toc-ch { position: relative; padding-left: 1.4em; }
+.ttoc .toc-ch.shut > ol { display: none; }
+.ttoc .toc-ch:not(.shut) > .toc-tg { transform: rotate(90deg); }
