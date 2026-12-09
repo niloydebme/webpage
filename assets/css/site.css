@@ -449,10 +449,11 @@ sup.fn a { text-decoration: none; }
 ol.refs { font-size: 15px; padding-left: 2.2em; }
 ol.refs li { margin-bottom: 0.35em; }
 
-/* Dark mode: transparent line-art figures are inverted (hue kept) so they sit on the dark page;
-   colour-map figures (.keep) stay on a white card so their colour scales keep their meaning. */
-[data-theme="dark"] figure.tfig img { filter: invert(0.86) hue-rotate(180deg); }
-[data-theme="dark"] figure.tfig img.keep { filter: none; background: #fff; border-radius: 4px; padding: 6px; }
+/* Dark mode: each figure has a dark twin (darksvg.py: greys inverted, pale fills darkened,
+   embedded colour maps untouched); only the one for the current theme is shown/loaded. */
+figure.tfig img.fig-dark { display: none; }
+[data-theme="dark"] figure.tfig img.fig-light { display: none; }
+[data-theme="dark"] figure.tfig img.fig-dark { display: inline; }
 
 /* Bookmarks: floating button + panel with the contents, current section marked */
 .bm-btn { position: fixed; right: 18px; bottom: 18px; z-index: 30; display: flex; align-items: center; gap: 6px;
