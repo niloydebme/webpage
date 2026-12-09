@@ -384,10 +384,10 @@ details[open] > summary .when-closed { display: none; }
 
 .tpost { counter-reset: none; }
 .tpost-head { text-align: center; margin: 0.4em 0 1.6em; }
-.tpost-head h1 { font-size: 26px; margin: 0 0 0.25em; }
-.tpost-head .sub { font-size: 17px; color: var(--soft); margin: 0 0 0.9em; }
-.tpost-head .by { font-family: var(--sans); font-size: 14px; color: var(--grey); margin: 0; }
-.tpost-head .tm { font-size: 13px; color: var(--grey); max-width: 600px; margin: 1em auto 0; line-height: 1.45; }
+.tpost-head h1 { font-size: 24px; margin: 0 0 0.25em; }
+.tpost-head .sub { font-size: 16px; color: var(--soft); margin: 0 0 0.9em; }
+.tpost-head .by { font-size: 15px; color: var(--grey); margin: 0; }
+.tpost-head .tm { font-size: 14px; color: var(--grey); max-width: 600px; margin: 1em auto 0; line-height: 1.45; }
 
 .tpost p { text-align: justify; hyphens: auto; }
 .tpost .tpost-head p { text-align: center; }
@@ -397,7 +397,7 @@ details[open] > summary .when-closed { display: none; }
 .tpost .gt { font-family: var(--sans); font-size: 0.85em; color: var(--grey); margin: 0 0.25em; }
 .tpost .nobr { white-space: nowrap; }
 
-.ttoc { border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); padding: 0.4em 0 0.8em; margin-bottom: 1.4em; }
+.ttoc { border-top: 1px solid var(--rule); padding: 0.4em 0 0.8em; }
 .ttoc h2 { margin: 0.6em 0 0.5em; }
 .ttoc ol { list-style: none; padding-left: 0; margin: 0; }
 .ttoc ol ol { padding-left: 1.9em; margin: 0.15em 0 0.35em; }
@@ -409,9 +409,9 @@ details[open] > summary .when-closed { display: none; }
 .ttoc ol ol .tn { min-width: 2.5em; }
 
 .tchap { border-top: 1px solid var(--rule); margin-top: 2.2em; }
-.tchap h2.chap { font-size: 22px; margin: 1.1em 0 0.7em; }
+.tchap h2.chap { font-size: 19px; margin: 1.1em 0 0.7em; }
 .chap-num { display: block; font-family: var(--sans); font-size: 13px; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; color: var(--grey); margin-bottom: 0.15em; }
-.tchap h3 { font-size: 17.5px; margin: 1.5em 0 0.5em; }
+.tchap h3 { font-size: 17px; margin: 1.5em 0 0.5em; }
 .sec-num { display: inline-block; min-width: 2.4em; }
 .tchap [id] { scroll-margin-top: 16px; }
 
@@ -481,11 +481,3 @@ ol.refs li { margin-bottom: 0.35em; }
 @media print { .bm-btn, .bm-panel { display: none !important; } }
 .tpost .tbl-wrap, .tpost .eq { position: relative; }  /* keep MathJax hidden copies inside scroll boxes */
 
-/* Contents: single rule (chapter 1 rule closes it), foldable section lists */
-.ttoc { border-bottom: none; margin-bottom: 0; }
-.ttoc h2 { display: flex; justify-content: space-between; align-items: baseline; }
-.ttoc .toc-all { font-family: var(--sans); font-size: 13px; font-weight: 400; color: var(--link); background: none; border: 0; padding: 0; cursor: pointer; }
-.ttoc .toc-tg { font-size: 11px; width: 1.4em; margin-left: -1.4em; color: var(--grey); background: none; border: 0; padding: 0; cursor: pointer; transition: transform 0.15s; }
-.ttoc .toc-ch { position: relative; padding-left: 1.4em; }
-.ttoc .toc-ch.shut > ol { display: none; }
-.ttoc .toc-ch:not(.shut) > .toc-tg { transform: rotate(90deg); }

@@ -1,7 +1,7 @@
 # News & Updates on the home page, newest first. `text` accepts inline HTML.
 
 - date: "2026-12-09"
-  text: "My first blog post, on modelling cold-water injection into a hot, deformable reservoir with COMSOL, is out. Give it a <a href='/webpage/year-archive/thm-cold-water-injection/' target='_blank' rel='noopener'>read</a>."
+  text: "My first blog post on modelling cold-water injection into a hot, deformable reservoir with COMSOL is out. Give it a <a href='/webpage/year-archive/thm-cold-water-injection/' target='_blank' rel='noopener'>read</a>."
 
 - date: "2026-10-11"
   text: "Defended my M.Sc. thesis, &lsquo;Modal decomposition and non-intrusive parametric reduced-order modeling for reservoir pressure and rate transient analysis&rsquo;."
