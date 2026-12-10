@@ -24,6 +24,7 @@
     <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.2M12 19.8V22M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2 12h2.2M19.8 12H22M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></svg>
   </button>
 
+  {% unless page.standalone %}
   <header class="masthead-min">
     <a href="{{ '/' | relative_url }}" class="portrait">
       <img src="{{ author.avatar | prepend: '/images/' | relative_url }}" alt="{{ author.name }}">
@@ -54,8 +55,9 @@
       <a href="{{ link.url | relative_url }}"{% if current %} class="current" aria-current="page"{% endif %}>{{ link.title }}</a>
     {% endfor %}
   </nav>
+  {% endunless %}
 
-  <main class="page-body">
+  <main class="page-body{% if page.standalone %} standalone{% endif %}">
     {% if page.collection == "publications" %}
       <h1 class="doc-title">{{ page.title }}</h1>
       {% include pub-header.html %}

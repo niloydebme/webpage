@@ -485,3 +485,8 @@ figure.tfig img.fig-dark { display: none; }
 @media print { .bm-btn, .bm-panel { display: none !important; } }
 .tpost .tbl-wrap, .tpost .eq { position: relative; }  /* keep MathJax hidden copies inside scroll boxes */
 
+
+/* Standalone pages (technical notes): no site header/tabs, just top spacing */
+.page-body.standalone { padding-top: 48px; }
+.tpost-head .by a { color: inherit; text-decoration: none; }
+.tpost-head .by a:hover { text-decoration: underline; }
