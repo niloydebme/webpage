@@ -1,7 +1,7 @@
 # News & Updates on the home page, newest first. `text` accepts inline HTML.
 
 - date: "2027-01-02"
-  text: "Preprints available for my work on &lsquo;SSA for flow regimes&rsquo; [<a href='https://eartharxiv.org/repository/view/17173/' target='_blank' rel='noopener'>EarthArXiv &rsquo;27a</a>] and &lsquo;OpInf for nonlinear well testing&rsquo; [<a href='https://eartharxiv.org/repository/view/17174/' target='_blank' rel='noopener'>EarthArXiv &rsquo;27b</a>]."
+  text: "Preprints are available for my work on &lsquo;SSA for flow-regime identification&rsquo; [<a href='https://eartharxiv.org/repository/view/17173/' target='_blank' rel='noopener'>EarthArXiv &rsquo;27a</a>] and &lsquo;OpInf for nonlinear well testing&rsquo; [<a href='https://eartharxiv.org/repository/view/17174/' target='_blank' rel='noopener'>EarthArXiv &rsquo;27b</a>]."
 
 - date: "2026-12-09"
   text: "My technical note on modeling cold-water injection into a hot, deformable reservoir with COMSOL is out. Give it a <a href='/webpage/year-archive/thm-cold-water-injection/' target='_blank' rel='noopener'>read</a>."
