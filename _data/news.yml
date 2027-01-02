@@ -1,7 +1,7 @@
 # News & Updates on the home page, newest first. `text` accepts inline HTML.
 
 - date: "2027-01-02"
-  text: "Two preprints are available on EarthArXiv, on <a href='https://eartharxiv.org/repository/view/17173/' target='_blank' rel='noopener'>flow-regime identification by singular spectrum analysis</a> and <a href='https://eartharxiv.org/repository/view/17174/' target='_blank' rel='noopener'>operator inference for nonlinear well tests</a>."
+  text: "Preprints are available: <a href='https://eartharxiv.org/repository/view/17173/' target='_blank' rel='noopener'>SSA for flow-regime identification</a>, <a href='https://eartharxiv.org/repository/view/17174/' target='_blank' rel='noopener'>Operator inference for nonlinear well tests</a>."
 
 - date: "2026-12-09"
   text: "My technical note on modeling cold-water injection into a hot, deformable reservoir with COMSOL is out. Give it a <a href='/webpage/year-archive/thm-cold-water-injection/' target='_blank' rel='noopener'>read</a>."
