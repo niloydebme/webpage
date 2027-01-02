@@ -16,18 +16,18 @@ redirect_from:
 
 <section class="news">
   <h2>News &amp; Updates</h2>
-  {% comment %}Newest first. The latest 10 show; older items are under "See all". Edit _data/news.yml.{% endcomment %}
+  {% comment %}Newest first. The latest 6 show; older items are under "See all". Edit _data/news.yml.{% endcomment %}
   {% assign news = site.data.news | sort: "date" | reverse %}
   <ul>
-    {% for item in news limit: 10 %}
+    {% for item in news limit: 6 %}
     <li><div><span class="news-date">{{ item.date }}</span><span>{{ item.text }}</span></div></li>
     {% endfor %}
   </ul>
-  {% if news.size > 10 %}
+  {% if news.size > 6 %}
   <details class="news-more">
     <summary>See all ({{ news.size }})</summary>
     <ul>
-      {% for item in news offset: 10 %}
+      {% for item in news offset: 6 %}
       <li><div><span class="news-date">{{ item.date }}</span><span>{{ item.text }}</span></div></li>
       {% endfor %}
     </ul>
